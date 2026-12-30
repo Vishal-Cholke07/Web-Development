@@ -1,8 +1,10 @@
-let username;
-let password;
+let radius;
+let circumference;
+const PI = 3.14159;
 
 document.getElementById("mySubmit").onclick = function(){
-    username = document.getElementById("mytext").value;
-    password = document.getElementById("mypass").value;
-    document.getElementById("myH1").textContent = `Hello ${username}`;
+    radius = document.getElementById("mytext").value;
+    radius = Number(radius)
+    circumference = 2 * Pi * radius ;
+    document.getElementById("myH3").textContent = circumference;
 }
