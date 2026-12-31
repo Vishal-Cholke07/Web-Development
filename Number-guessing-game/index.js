@@ -8,5 +8,27 @@ let guess;
 let running = true;
 
 while(running){
-    guess = document.getElementById("myGuess")
+    guess = window.prompt(`Guess a number between ${minNum} - ${maxNum}`);
+    guess = Number(guess);
+
+    if(isNaN(guess)){
+        window.alert("Please enter valid number");
+    }
+    else if(guess < minNum || guess > maxNum){
+        window.alert("Please enter valid number");
+    }
+    else{
+        attempts++;
+        if(guess < answer){
+            window.alert("Go higher!");
+        }
+        else if(guess > answer){
+            window.alert("Go lower!");
+        }
+        else{
+            window.alert(`Congratulations !🎊🎊 . It took you ${attempts} attempts.`);
+            running = false
+        }
+    }
+    
 }
