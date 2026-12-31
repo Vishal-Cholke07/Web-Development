@@ -8,21 +8,21 @@ const genderRes = document.getElementById("genderRes");
 
 mySubmit.onclick = function(){
     if(myCheckbox.checked){
-        subResult.textContent = `You are subscribed`
+        subResult.textContent = `You are subscribed`;
     }else{
-        subResult.textContent = `You are Not subscribed`
+        subResult.textContent = `You are Not subscribed`;
     }
 
     if(genderMale.checked){
-        genderRes.textContent = `You are Male`
+        genderRes.textContent = `You are Male`;
     }
     else if(genderFemale.checked){
-        genderRes.textContent = `You are Female`
+        genderRes.textContent = `You are Female`;
     }
     else if(genderNon.checked){
-        genderRes.textContent = `Prefer Not to Say`
+        genderRes.textContent = `Prefer Not to Say`;
     }
     else{
-        genderRes.textContent = `select atleast one option`
+        genderRes.textContent = `Select atleast one option`;
     }
 }
