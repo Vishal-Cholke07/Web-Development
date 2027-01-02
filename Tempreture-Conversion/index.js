@@ -7,11 +7,12 @@ let temp
 function convert(){
 
     if(tofahrenheit.checked){
-        temp = (textbox*1.8)+32
-        result.textContent =  `${temp} `
+        temp = (textbox*1.8)+32 ;
+        result.textContent =  `${temp} °C`;
     }
     else if(toCelcius){
-
+        temp = (textbox*1.8)+32
+        result.textContent =  `${temp} °C`
     }
     else{
         result.textContent = "Select a conversion type."
