@@ -14,14 +14,14 @@ function generatePassword(passwordLength , includeLowercase ,includeUppercase , 
     allowedChars += includeNumbers ? numberChars : "";
     allowedChars += includeSymbols ? symbolChars : "";
 
-    if (length <= 0){
+    if (passwordLength <= 0){
         return `(Password Length must be atleast 1)`;
     }
     if(allowedChars.length === 0){
         return `(Atleast one set of charecters need to be selected)`;
     }
 
-    for (let i = 0; i<length; i++){
+    for (let i = 0; i<passwordLength; i++){
         const randomIndex = Math.floor(Math.random() * allowedChars.length);
         password += allowedChars[randomIndex];
     }
