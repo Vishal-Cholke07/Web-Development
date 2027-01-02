@@ -11,8 +11,8 @@ function convert(){
         result.textContent =  `${temp} °C`;
     }
     else if(toCelcius){
-        temp = (textbox*1.8)+32
-        result.textContent =  `${temp} °C`
+        temp = (textbox -32)*5/9;
+        result.textContent =  `${temp} °F`
     }
     else{
         result.textContent = "Select a conversion type."
