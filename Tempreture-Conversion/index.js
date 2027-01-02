@@ -8,11 +8,11 @@ function convert(){
 
     if(tofahrenheit.checked){
         temp = Number(textbox.value) * 9/5 +32;
-        result.textContent = `${temp} ºF`;
+        result.textContent = `${temp.toFixed(1)} ºF`;
     }
     else if(toCelcius.checked){
-        temp = Number(textbox.value) - 32 * 5/8;
-        result.textContent = `${temp} ºC`;
+        temp = Number((textbox.value) - 32) * 5/9;
+        result.textContent = `${temp.toFixed(1)} ºC`;
     }
     else{
         result.textContent = "Select a conversion type.";
