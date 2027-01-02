@@ -13,13 +13,23 @@ function generatePassword(passwordLength , includeLowercase ,includeUppercase , 
     allowedChars += includeUppercase ? uppercaseChars : "";
     allowedChars += includeNumbers ? numberChars : "";
     allowedChars += includeSymbols ? symbolChars : "";
+
+    if (length <= 0){
+        return '(Password Length must be atleast 1)';
+    }
+
+    if(allowedChars.length === 0){
+        return`(Atleast one set of charecters need to be selected)`;
+    }
+
+    return ``;
 }
 
 const passwordLength = 12;
-const includeLowercase = true;
-const includeUppercase = true;
-const includeNumbers = true;
-const includeSymbols = true;
+const includeLowercase = false;
+const includeUppercase = false;
+const includeNumbers = false;
+const includeSymbols = false;
 
 const password = generatePassword(passwordLength, 
                                     includeLowercase,
