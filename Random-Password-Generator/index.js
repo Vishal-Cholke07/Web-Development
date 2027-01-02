@@ -21,14 +21,19 @@ function generatePassword(passwordLength , includeLowercase ,includeUppercase , 
         return `(Atleast one set of charecters need to be selected)`;
     }
 
-    return ``;
+    for (let i = 0; i<length; i++){
+        const randomIndex = Math.floor(Math.random() * allowedChars.length);
+        password += allowedChars[randomIndex];
+    }
+
+    return password;
 }
 
 const passwordLength = 12;
-const includeLowercase = false;
-const includeUppercase = false;
-const includeNumbers = false;
-const includeSymbols = false;
+const includeLowercase = true;
+const includeUppercase = true;
+const includeNumbers = true;
+const includeSymbols = true;
 
 const password = generatePassword(passwordLength, 
                                     includeLowercase,
