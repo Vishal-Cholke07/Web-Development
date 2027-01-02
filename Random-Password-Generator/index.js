@@ -15,11 +15,10 @@ function generatePassword(passwordLength , includeLowercase ,includeUppercase , 
     allowedChars += includeSymbols ? symbolChars : "";
 
     if (length <= 0){
-        return '(Password Length must be atleast 1)';
+        return `(Password Length must be atleast 1)`;
     }
-
     if(allowedChars.length === 0){
-        return`(Atleast one set of charecters need to be selected)`;
+        return `(Atleast one set of charecters need to be selected)`;
     }
 
     return ``;
